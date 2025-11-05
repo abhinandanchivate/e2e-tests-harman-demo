@@ -8,7 +8,7 @@ class TestUnicodeSupport:
     @pytest.mark.parametrize("locale_code,pattern", [
         ('ar-AE', r'[\u0600-\u06FF]'),
         ('zh-CN', r'[\u4E00-\u9FFF]'),
-        ('he-IL', r'[\u0590-\u05FF]'),
+        ('en-XA', r'[\u0590-\u05FF]'),
     ])
     def test_complex_scripts(self, browser, base_url, locale_code, pattern):
         context = browser.new_context(locale=locale_code)

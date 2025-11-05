@@ -13,7 +13,7 @@ class TestPluralization:
     
     @pytest.mark.pluralization
     def test_gender_content(self, page, base_url):
-        page.goto(f"{base_url}/product?lang=en-US")
+        page.goto(f"{base_url}/product?lang=en-DE")
         page.wait_for_load_state("networkidle")
         gender = page.locator('[data-testid="gender-tag"]')
         assert gender.is_visible()

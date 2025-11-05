@@ -20,7 +20,7 @@ class BasePage:
         self.page.wait_for_load_state("networkidle")
     
     def get_current_locale(self) -> str:
-        return self.page.evaluate("() => localStorage.getItem('preferredLocale')")
+        return self.page.evaluate("() => localStorage.getItem('i18nextLng')")
     
     def get_html_direction(self) -> str:
         return self.page.locator('html').get_attribute('dir') or 'ltr'

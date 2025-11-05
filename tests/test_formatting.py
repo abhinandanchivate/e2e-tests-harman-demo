@@ -2,7 +2,7 @@ import pytest
 from page_objects.product_page import ProductPage
 from fixtures.i18n_fixture import get_locale_config
 from babel.numbers import format_currency
-
+import re
 class TestLocaleAwareFormatting:
     '''Section 12: Locale-Aware Formatting Tests'''
     
@@ -28,4 +28,8 @@ class TestLocaleAwareFormatting:
         page.wait_for_load_state("networkidle")
         order_count = page.locator('[data-testid="order-count"]')
         assert order_count.is_visible()
+        order_count_text = order_count.text_content().strip()
+        order_number = int(re.search(r'\d+', order_count_text).group())
+        print("Order number extracted:", order_number)
+        assert order_number >= 0
         assert order_count.text_content()
