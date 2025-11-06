@@ -1,28 +1,28 @@
 <mxfile host="65bd71144e">
     <diagram id="qvyBCxZDCGzcbU5jG5qm" name="Page-1">
-        <mxGraphModel dx="621" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="807" dy="226" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="4" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="2" target="3">
+                <mxCell id="4" value="" style="edgeStyle=none;html=1;" parent="1" source="2" target="3" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="2" value="Playwright : it&#39;s an open source e2e and browser automation framework developed&amp;nbsp; by microsoft." style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="2" value="Playwright : it&#39;s an open source e2e and browser automation framework developed&amp;nbsp; by microsoft." style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="110" y="30" width="290" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="6" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="3" target="5">
+                <mxCell id="6" value="" style="edgeStyle=none;html=1;" parent="1" source="3" target="5" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="3" value="it allows you to automate browsers like chromium, webkit, and firefox." style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="3" value="it allows you to automate browsers like chromium, webkit, and firefox." style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="195" y="170" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="8" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="5" target="7">
+                <mxCell id="8" value="" style="edgeStyle=none;html=1;" parent="1" source="5" target="7" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="5" value="its a cross browser, cross platform and language agnostic --- available for pyhton, js/ts, java andC#" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="5" value="its a cross browser, cross platform and language agnostic --- available for pyhton, js/ts, java andC#" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="172.5" y="300" width="165" height="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="7" value="&lt;p data-end=&quot;666&quot; data-start=&quot;645&quot;&gt;&lt;strong data-end=&quot;666&quot; data-start=&quot;645&quot;&gt;Key Capabilities:&lt;/strong&gt;&lt;/p&gt;&lt;ul data-end=&quot;1053&quot; data-start=&quot;667&quot;&gt;&lt;li data-end=&quot;758&quot; data-start=&quot;667&quot;&gt;&lt;p data-end=&quot;758&quot; data-start=&quot;669&quot;&gt;Automates modern web apps with &lt;strong data-end=&quot;747&quot; data-start=&quot;700&quot;&gt;multi-tab, iframe, and network interception&lt;/strong&gt; support.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;813&quot; data-start=&quot;759&quot;&gt;&lt;p data-end=&quot;813&quot; data-start=&quot;761&quot;&gt;Works with &lt;strong data-end=&quot;789&quot; data-start=&quot;772&quot;&gt;real browsers&lt;/strong&gt; (headless or headed).&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;871&quot; data-start=&quot;814&quot;&gt;&lt;p data-end=&quot;871&quot; data-start=&quot;816&quot;&gt;Can test &lt;strong data-end=&quot;843&quot; data-start=&quot;825&quot;&gt;SPA frameworks&lt;/strong&gt; like React, Angular, Vue.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;963&quot; data-start=&quot;872&quot;&gt;&lt;p data-end=&quot;963&quot; data-start=&quot;874&quot;&gt;Supports &lt;strong data-end=&quot;903&quot; data-start=&quot;883&quot;&gt;mobile emulation&lt;/strong&gt;, &lt;strong data-end=&quot;920&quot; data-start=&quot;905&quot;&gt;geolocation&lt;/strong&gt;, &lt;strong data-end=&quot;937&quot; data-start=&quot;922&quot;&gt;permissions&lt;/strong&gt;, &lt;strong data-end=&quot;955&quot; data-start=&quot;939&quot;&gt;file uploads&lt;/strong&gt;, etc.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1053&quot; data-start=&quot;964&quot;&gt;&lt;p data-end=&quot;1053&quot; data-start=&quot;966&quot;&gt;&lt;strong data-end=&quot;993&quot; data-start=&quot;966&quot;&gt;Parallel test execution&lt;/strong&gt; with Playwright Test runner (or pytest plugin in Python).&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="7" value="&lt;p data-end=&quot;666&quot; data-start=&quot;645&quot;&gt;&lt;strong data-end=&quot;666&quot; data-start=&quot;645&quot;&gt;Key Capabilities:&lt;/strong&gt;&lt;/p&gt;&lt;ul data-end=&quot;1053&quot; data-start=&quot;667&quot;&gt;&lt;li data-end=&quot;758&quot; data-start=&quot;667&quot;&gt;&lt;p data-end=&quot;758&quot; data-start=&quot;669&quot;&gt;Automates modern web apps with &lt;strong data-end=&quot;747&quot; data-start=&quot;700&quot;&gt;multi-tab, iframe, and network interception&lt;/strong&gt; support.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;813&quot; data-start=&quot;759&quot;&gt;&lt;p data-end=&quot;813&quot; data-start=&quot;761&quot;&gt;Works with &lt;strong data-end=&quot;789&quot; data-start=&quot;772&quot;&gt;real browsers&lt;/strong&gt; (headless or headed).&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;871&quot; data-start=&quot;814&quot;&gt;&lt;p data-end=&quot;871&quot; data-start=&quot;816&quot;&gt;Can test &lt;strong data-end=&quot;843&quot; data-start=&quot;825&quot;&gt;SPA frameworks&lt;/strong&gt; like React, Angular, Vue.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;963&quot; data-start=&quot;872&quot;&gt;&lt;p data-end=&quot;963&quot; data-start=&quot;874&quot;&gt;Supports &lt;strong data-end=&quot;903&quot; data-start=&quot;883&quot;&gt;mobile emulation&lt;/strong&gt;, &lt;strong data-end=&quot;920&quot; data-start=&quot;905&quot;&gt;geolocation&lt;/strong&gt;, &lt;strong data-end=&quot;937&quot; data-start=&quot;922&quot;&gt;permissions&lt;/strong&gt;, &lt;strong data-end=&quot;955&quot; data-start=&quot;939&quot;&gt;file uploads&lt;/strong&gt;, etc.&lt;/p&gt;&lt;/li&gt;&lt;li data-end=&quot;1053&quot; data-start=&quot;964&quot;&gt;&lt;p data-end=&quot;1053&quot; data-start=&quot;966&quot;&gt;&lt;strong data-end=&quot;993&quot; data-start=&quot;966&quot;&gt;Parallel test execution&lt;/strong&gt; with Playwright Test runner (or pytest plugin in Python).&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="40" y="455" width="450" height="525" as="geometry"/>
                 </mxCell>
             </root>
@@ -40,69 +40,69 @@
         </mxGraphModel>
     </diagram>
     <diagram id="kp5JKu8j97NeZ1FWGmty" name="Page-3">
-        <mxGraphModel dx="776" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="807" dy="226" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-3" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-1" target="L4IrwHt-U-FpALom8xjC-2">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-3" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-1" target="L4IrwHt-U-FpALom8xjC-2" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-5" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-1" target="L4IrwHt-U-FpALom8xjC-4">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-5" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-1" target="L4IrwHt-U-FpALom8xjC-4" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-1" value="Test scripts / Runners" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-1" value="Test scripts / Runners" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="200" y="30" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-2" value="js/ts/java/C#/python" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-2" value="js/ts/java/C#/python" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="400" y="30" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-7" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-4" target="L4IrwHt-U-FpALom8xjC-6">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-7" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-4" target="L4IrwHt-U-FpALom8xjC-6" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-9" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-4" target="L4IrwHt-U-FpALom8xjC-8">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-9" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-4" target="L4IrwHt-U-FpALom8xjC-8" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-4" value="Playwright Client Lib&amp;nbsp;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-4" value="Playwright Client Lib&amp;nbsp;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="200" y="170" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="wnb4bT2VmroOQKeUfdea-2" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-6" target="wnb4bT2VmroOQKeUfdea-1">
+                <mxCell id="wnb4bT2VmroOQKeUfdea-2" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-6" target="wnb4bT2VmroOQKeUfdea-1" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-6" value="Language Binding (python SDK)" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-6" value="Language Binding (python SDK)" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="400" y="170" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-11" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-8" target="L4IrwHt-U-FpALom8xjC-10">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-11" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-8" target="L4IrwHt-U-FpALom8xjC-10" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-13" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-8" target="L4IrwHt-U-FpALom8xjC-12">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-13" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-8" target="L4IrwHt-U-FpALom8xjC-12" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-8" value="Playwright Core Engine&lt;div&gt;1. Launching browsers&lt;/div&gt;&lt;div&gt;2. handles events and context isolations&lt;/div&gt;&lt;div&gt;provides protocols abstractions&amp;nbsp;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-8" value="Playwright Core Engine&lt;div&gt;1. Launching browsers&lt;/div&gt;&lt;div&gt;2. handles events and context isolations&lt;/div&gt;&lt;div&gt;provides protocols abstractions&amp;nbsp;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="135" y="310" width="250" height="70" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-10" value="Node js" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-10" value="Node js" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="400" y="310" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-15" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="L4IrwHt-U-FpALom8xjC-12" target="L4IrwHt-U-FpALom8xjC-14">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-15" value="" style="edgeStyle=none;html=1;" parent="1" source="L4IrwHt-U-FpALom8xjC-12" target="L4IrwHt-U-FpALom8xjC-14" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-12" value="browser server / process&amp;nbsp;&lt;div&gt;managing browser context executes action (click , fill ,etc)&amp;nbsp;&lt;/div&gt;&lt;div&gt;capturing DOM , netwrok console etc.&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-12" value="browser server / process&amp;nbsp;&lt;div&gt;managing browser context executes action (click , fill ,etc)&amp;nbsp;&lt;/div&gt;&lt;div&gt;capturing DOM , netwrok console etc.&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="180" y="450" width="160" height="100" as="geometry"/>
                 </mxCell>
-                <mxCell id="L4IrwHt-U-FpALom8xjC-14" value="targeted Web application." style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="L4IrwHt-U-FpALom8xjC-14" value="targeted Web application." style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="200" y="650" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="wnb4bT2VmroOQKeUfdea-4" value="" style="edgeStyle=none;html=1;" edge="1" parent="1" source="wnb4bT2VmroOQKeUfdea-1" target="wnb4bT2VmroOQKeUfdea-3">
+                <mxCell id="wnb4bT2VmroOQKeUfdea-4" value="" style="edgeStyle=none;html=1;" parent="1" source="wnb4bT2VmroOQKeUfdea-1" target="wnb4bT2VmroOQKeUfdea-3" edge="1">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="wnb4bT2VmroOQKeUfdea-1" value="pip install playwright" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="wnb4bT2VmroOQKeUfdea-1" value="pip install playwright" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="600" y="170" width="120" height="60" as="geometry"/>
                 </mxCell>
-                <mxCell id="wnb4bT2VmroOQKeUfdea-3" value="install playwright lib : u are goingto do the following items :&amp;nbsp;&lt;div&gt;a python wrapper taht talks to nodejs driver process running ur playwright core.&lt;/div&gt;&lt;div&gt;nodejs ==&amp;gt; browser via CDP&amp;nbsp;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+                <mxCell id="wnb4bT2VmroOQKeUfdea-3" value="install playwright lib : u are goingto do the following items :&amp;nbsp;&lt;div&gt;a python wrapper taht talks to nodejs driver process running ur playwright core.&lt;/div&gt;&lt;div&gt;nodejs ==&amp;gt; browser via CDP&amp;nbsp;&lt;/div&gt;" style="whiteSpace=wrap;html=1;rounded=1;" parent="1" vertex="1">
                     <mxGeometry x="810" y="120" width="160" height="160" as="geometry"/>
                 </mxCell>
                 <UserObject label="Python API  →  JSON-RPC call  →  Node.js Core  →  Browser DevTools Protocol" link="Python API  →  JSON-RPC call  →  Node.js Core  →  Browser DevTools Protocol" id="wnb4bT2VmroOQKeUfdea-5">
-                    <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+                    <mxCell style="text;whiteSpace=wrap;" parent="1" vertex="1">
                         <mxGeometry x="290" y="840" width="510" height="40" as="geometry"/>
                     </mxCell>
                 </UserObject>
@@ -110,19 +110,19 @@
         </mxGraphModel>
     </diagram>
     <diagram id="Zc82SdkpxyvZLB11PqAp" name="Page-4">
-        <mxGraphModel dx="621" dy="476" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="807" dy="226" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <UserObject label="[1] Test Runner (pytest, unittest, etc.)&#xa;        │&#xa;        ▼&#xa;[2] Playwright Python Client (API layer)&#xa;        │&#xa;        ▼&#xa;[3] Playwright Core (Node.js bridge)&#xa;        │&#xa;        ▼&#xa;[4] BrowserServer (launch Chromium/WebKit/Firefox)&#xa;        │&#xa;        ▼&#xa;[5] Browser Context (isolated environment)&#xa;        │&#xa;        ▼&#xa;[6] Page Object (DOM tab)&#xa;        │&#xa;        ▼&#xa;[7] Executes Actions → Click, Fill, Assert&#xa;        │&#xa;        ▼&#xa;[8] Collects Artifacts → Logs, Screenshots, Traces&#xa;        │&#xa;        ▼&#xa;[9] Reports Results → pytest HTML report / Allure / CI logs" link="[1] Test Runner (pytest, unittest, etc.)&#xa;        │&#xa;        ▼&#xa;[2] Playwright Python Client (API layer)&#xa;        │&#xa;        ▼&#xa;[3] Playwright Core (Node.js bridge)&#xa;        │&#xa;        ▼&#xa;[4] BrowserServer (launch Chromium/WebKit/Firefox)&#xa;        │&#xa;        ▼&#xa;[5] Browser Context (isolated environment)&#xa;        │&#xa;        ▼&#xa;[6] Page Object (DOM tab)&#xa;        │&#xa;        ▼&#xa;[7] Executes Actions → Click, Fill, Assert&#xa;        │&#xa;        ▼&#xa;[8] Collects Artifacts → Logs, Screenshots, Traces&#xa;        │&#xa;        ▼&#xa;[9] Reports Results → pytest HTML report / Allure / CI logs" id="tYwwLwEUwu621IvIRzSL-1">
-                    <mxCell style="text;whiteSpace=wrap;" vertex="1" parent="1">
+                    <mxCell style="text;whiteSpace=wrap;" parent="1" vertex="1">
                         <mxGeometry x="200" y="150" width="340" height="380" as="geometry"/>
                     </mxCell>
                 </UserObject>
-                <mxCell id="tYwwLwEUwu621IvIRzSL-2" value="Why NodeJs :&amp;nbsp; playwright was created by the same core team that built puppeteer .&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;purpose : to cross browser successor :&amp;nbsp;&lt;/div&gt;&lt;div&gt;1. NodeJs as foundation&amp;nbsp;&lt;/div&gt;&lt;div&gt;browsers like chromium, webkit, firefox expose thier automation interfafes via devtools protocols : JSON-RPC or websocket based.&lt;/div&gt;&lt;div&gt;NOdejs is very excellent in async work, event driven IOs.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="tYwwLwEUwu621IvIRzSL-2" value="Why NodeJs :&amp;nbsp; playwright was created by the same core team that built puppeteer .&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;purpose : to cross browser successor :&amp;nbsp;&lt;/div&gt;&lt;div&gt;1. NodeJs as foundation&amp;nbsp;&lt;/div&gt;&lt;div&gt;browsers like chromium, webkit, firefox expose thier automation interfafes via devtools protocols : JSON-RPC or websocket based.&lt;/div&gt;&lt;div&gt;NOdejs is very excellent in async work, event driven IOs.&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="120" y="570" width="260" height="200" as="geometry"/>
                 </mxCell>
-                <mxCell id="tYwwLwEUwu621IvIRzSL-3" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                <mxCell id="tYwwLwEUwu621IvIRzSL-3" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
                     <mxGeometry x="170" y="830" width="120" height="60" as="geometry"/>
                 </mxCell>
             </root>
